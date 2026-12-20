@@ -1,7 +1,16 @@
 {
     "name": "italystrap/event",
     "description": "WordPress and Psr-14 Event API the OOP way",
-    "keywords": ["psr", "psr-14", "event", "events", "WordPress", "plugin API", "hook", "hooks"],
+    "keywords": [
+        "psr",
+        "psr-14",
+        "event",
+        "events",
+        "WordPress",
+        "plugin API",
+        "hook",
+        "hooks"
+    ],
     "type": "library",
     "license": "MIT",
     "authors": [
@@ -15,7 +24,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "php" : ">=7.4",
+        "php": ">=7.4",
         "psr/event-dispatcher": "^1.0",
         "psr/log": "^1.1"
     },

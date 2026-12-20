@@ -1,11 +1,11 @@
 # ItalyStrap PSR-14 Event API integrations with WordPress and WordPress Plugin API implementation
 
-[![Tests Status](https://github.com/ItalyStrap/event/actions/workflows/test.yml/badge.svg)](https://github.com/ItalyStrap/event/actions)
 [![Latest Stable Version](https://img.shields.io/packagist/v/italystrap/event.svg)](https://packagist.org/packages/italystrap/event)
 [![Total Downloads](https://img.shields.io/packagist/dt/italystrap/event.svg)](https://packagist.org/packages/italystrap/event)
 [![Latest Unstable Version](https://img.shields.io/packagist/vpre/italystrap/event.svg)](https://packagist.org/packages/italystrap/event)
-[![License](https://img.shields.io/packagist/l/italystrap/event.svg)](https://packagist.org/packages/italystrap/event)
 ![PHP from Packagist](https://img.shields.io/packagist/php-v/italystrap/event)
+[![License](https://img.shields.io/packagist/l/italystrap/event.svg)](https://packagist.org/packages/italystrap/event)
+[![Tests Status](https://github.com/ItalyStrap/event/actions/workflows/test.yml/badge.svg)](https://github.com/ItalyStrap/event/actions)
 ![Scrutinizer code quality (GitHub/Bitbucket)](https://img.shields.io/scrutinizer/quality/g/ItalyStrap/event?label=Scrutinizer)
 
 PSR-14 Event Dispatcher implementation for WordPress and wrappers around the WordPress Plugin API (Events aka Hooks)
@@ -25,6 +25,8 @@ The naming convention I used is: when you encounter the word `Global*` means tha
 
 * [Installation](#installation)
 * [Introduction](#introduction)
+* [How an Event-Driven System Works](#how-an-event-driven-system-works)
+* [How the WordPress Event System Works: Core APIs](#how-the-wordpress-event-system-works-core-apis)
 * [Basic Usage](#basic-usage)
 * [Advanced Usage](#advanced-usage)
 * [Contributing](#contributing)
@@ -73,7 +75,7 @@ In the following sections of this documentation, we will delve deeper into the s
 
 Let's continue our journey into the world of event-driven programming!
 
-##  How an Event-Driven System Works
+## How an Event-Driven System Works
 
 In this section, we'll provide an overview of how an event-driven system operates, explaining fundamental concepts, highlighting key components, and offering examples of common use cases for event-driven systems.
 
